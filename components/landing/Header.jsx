@@ -21,7 +21,7 @@ function Header() {
 
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2 group">
-                    <div className="bg-foreground text-background p-1.5 rounded-lg transition-transform group-hover:scale-105">
+                    <div className="bg-primary text-background p-1.5 rounded-lg transition-transform group-hover:scale-105">
                         <FlameIcon />
                     </div>
                     <span className="font-semibold text-sm tracking-tight text-foreground">
